@@ -1,0 +1,9 @@
+# Install PyTorch/DGL/PyTorch Geometric with wheels matching the local CUDA setup.
+torch>=2.0.1
+dgl>=1.1.1
+torch-geometric
+numpy
+scipy
+networkx
+scikit-learn
+tqdm
